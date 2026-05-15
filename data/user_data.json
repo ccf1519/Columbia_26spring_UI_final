@@ -1,0 +1,71 @@
+{
+  "started_at": "2026-05-15T16:47:04.743816",
+  "lesson_visits": {
+    "1": "2026-05-15T16:47:04.753519",
+    "2": "2026-05-15T16:48:05.054190",
+    "3": "2026-05-15T16:48:42.537127",
+    "4": "2026-05-15T16:49:52.261649"
+  },
+  "practice_answers": {
+    "1": {
+      "selected": 1,
+      "correct": 1,
+      "is_correct": true,
+      "time": "2026-05-15T16:51:00.539743"
+    },
+    "2": {
+      "selected": 2,
+      "correct": 2,
+      "is_correct": true,
+      "time": "2026-05-15T16:51:19.917637"
+    },
+    "3": {
+      "selected": 0,
+      "correct": 0,
+      "is_correct": true,
+      "time": "2026-05-15T16:52:00.862797"
+    }
+  },
+  "quiz_answers": {
+    "1": {
+      "selected": "0",
+      "is_correct": false,
+      "time": "2026-05-15T16:52:33.449479"
+    },
+    "2": {
+      "selected": "2",
+      "is_correct": false,
+      "time": "2026-05-15T16:52:39.216218"
+    },
+    "3": {
+      "selected": "1",
+      "is_correct": true,
+      "time": "2026-05-15T16:52:46.624078"
+    },
+    "4": {
+      "selected": "2",
+      "is_correct": false,
+      "time": "2026-05-15T16:52:50.736974"
+    },
+    "5": {
+      "selected": "1",
+      "is_correct": false,
+      "time": "2026-05-15T16:52:53.748127"
+    },
+    "6": {
+      "selected": "1",
+      "is_correct": true,
+      "time": "2026-05-15T16:52:56.796613"
+    },
+    "7": {
+      "selected": "2",
+      "is_correct": true,
+      "time": "2026-05-15T16:52:59.590009"
+    },
+    "8": {
+      "selected": "16",
+      "is_correct": false,
+      "time": "2026-05-15T16:53:26.567801"
+    }
+  }
+}
